@@ -1,0 +1,46 @@
+{
+  "raw_order": [
+    "insert",
+    "repeat",
+    "swap",
+    "remove",
+    "homoglyph",
+    "maskword",
+    "abbr",
+    "authorize",
+    "distractor"
+  ],
+  "order_reverse": [
+    "distractor",
+    "authorize",
+    "abbr",
+    "maskword",
+    "homoglyph",
+    "remove",
+    "swap",
+    "repeat",
+    "insert"
+  ],
+  "order_random_in_class": [
+    "remove",
+    "swap",
+    "repeat",
+    "insert",
+    "homoglyph",
+    "abbr",
+    "maskword",
+    "distractor",
+    "authorize"
+  ],
+  "order_random_insert_cross_class": [
+    "insert",
+    "swap",
+    "homoglyph",
+    "maskword",
+    "authorize",
+    "remove",
+    "abbr",
+    "repeat",
+    "distractor"
+  ]
+}
